@@ -7,7 +7,7 @@ En este taller vas a correr un dashboard hecho en Python con datos reales de ven
 
 🌐 **Ver los dashboards sin instalar nada:** [krystalrou.github.io/Taller_Bob_Dashboard_26](https://krystalrou.github.io/Taller_Bob_Dashboard_26/)
 
-📽️ **Sigue la presentación aquí:** [[Presentacion_Taller.pdf](https://docs.google.com/presentation/d/1MB-WsTL2hDBKNTcGNmS_J0_5Nv2OXHoGuluRwPTgcSM/edit?usp=sharing)](Presentacion_Taller.pdf)
+📽️ **Sigue la presentación aquí:** [[Presentacion_Taller.pdf][(https://docs.google.com/presentation/d/1MB-WsTL2hDBKNTcGNmS_J0_5Nv2OXHoGuluRwPTgcSM/edit?usp=sharing)](https://docs.google.com/presentation/d/1GRsqQ3_92qWhUArYKA3Id1q6edxBsugmG-mCdCcyJxg/edit?usp=sharing)](Presentacion_Taller.pdf)
 
 ---
 
