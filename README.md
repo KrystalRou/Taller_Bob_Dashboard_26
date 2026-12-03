@@ -158,4 +158,4 @@ Datos de la fresadora: *AI4I 2020 Predictive Maintenance Dataset*, S. Matzka, UC
 ---
 
 ## 📚 Sigue aprendiendo
-Aprende gratis con IBM Bob e IBM SkillsBuild: **(https://skillsbuild.org/learn-with-ibm-bob?ngo-id=0302&utm_source=other&utm_medium=organic&utm_campaign=aca-stdamb_NIIT_32)https://skillsbuild.org/learn-with-ibm-bob?ngo-id=0302&utm_source=other&utm_medium=organic&utm_campaign=aca-stdamb_NIIT_32]**
+Aprende gratis con IBM Bob e IBM SkillsBuild: **[(https://skillsbuild.org/learn-with-ibm-bob?ngo-id=0302&utm_source=other&utm_medium=organic&utm_campaign=aca-stdamb_NIIT_32)https://skillsbuild.org/learn-with-ibm-bob?ngo-id=0302&utm_source=other&utm_medium=organic&utm_campaign=aca-stdamb_NIIT_32]** **[https://skillsbuild.org/learn-with-ibm-bob?ngo-id=0334&utm_source=other&utm_medium=organic&utm_campaign=stdamb_NIIT_20https://skillsbuild.org/learn-with-ibm-bob?ngo-id=0334&utm_source=other&utm_medium=organic&utm_campaign=stdamb_NIIT_20]**
